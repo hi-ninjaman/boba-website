@@ -1,0 +1,17 @@
+.image {
+    length:200px;
+    width:200px;
+    center:middle;
+}
+
+.blue {
+    color:navy;
+}
+
+body {
+    text-align: center;
+    font-family: "Arial";
+    font-size: medium;
+    background: azure;
+    color: navy;
+}
